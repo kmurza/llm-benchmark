@@ -1,0 +1,4 @@
+﻿experiment_id,experiment,repeats,prompt_tokens_mean,prompt_tokens_median,output_tokens_mean,output_tokens_median,ttft_sec_mean,ttft_sec_median,tpot_sec_mean,tpot_sec_median,total_time_sec_mean,total_time_sec_median,output_tokens_per_sec_mean,output_tokens_per_sec_median,rss_before_mb_mean,rss_before_mb_median,rss_after_mb_mean,rss_after_mb_median,rss_peak_mb_mean,rss_peak_mb_median
+E0_20261202_153013_1b5292,E0_baseline,3,115.0,115.0,128.0,128.0,1.29427,1.2832,0.08629,0.08922,12.25273,12.5985,11.64967,11.208,2390.76667,2391.14,2396.86,2399.72,2396.86,2399.72
+E1_20261202_153606_728fd5,E1_long_input,3,2019.0,2019.0,128.0,128.0,15.0202,15.4078,0.11087,0.11001,29.10107,29.0948,9.02567,9.09,2414.52333,2420.32,2421.40667,2420.86,2426.69333,2423.04
+E2_20261202_154200_04405c,E2_long_output,3,115.0,115.0,512.0,512.0,1.28533,1.2813,0.09188,0.09256,48.2326,48.5784,10.89,10.804,2472.84333,2487.82,2502.5,2509.83,2502.50667,2509.85
